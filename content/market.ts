@@ -19,9 +19,9 @@ const withVat = (net: number) => Math.round(net * (1 + product.siVatRate) * 100)
 export const marketRows: readonly MarketRow[] = [
   { id: 'wood600', grams: 600, retail: 44, approx: true, digits: 2 },
   { id: 'wood1000', grams: 1000, retail: [58, 85], approx: false, digits: 2 },
+  { id: 'composite600', grams: 600, retail: 82, approx: true, digits: 3 },
   { id: 'oursNoCase', grams: product.weightGrams, retail: withVat(product.variants[0].priceExclVat), approx: false, digits: 3, ours: 'nocase' },
   { id: 'oursCase', grams: product.weightGrams, retail: withVat(product.variants[1].priceExclVat), approx: false, digits: 3, ours: 'case' },
-  { id: 'composite600', grams: 600, retail: 82, approx: true, digits: 3 },
 ];
 
 export function perGram(row: MarketRow): string {

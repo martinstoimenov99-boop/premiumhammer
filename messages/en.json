@@ -2,9 +2,9 @@
   "meta": {
     "siteName": "Premium Hammer by Tomstroj",
     "homeTitle": "Premium Hammer — Copper Assembly Hammer | Tomstroj",
-    "homeDescription": "A 620 g copper assembly hammer with an aluminium carbon shaft and knurled anodised grip. Made in Slovenia. From €45 excl. VAT, pay by invoice.",
+    "homeDescription": "A 620 g copper assembly hammer with an aluminium carbon shaft and knurled anodised grip. Made in Slovenia. From {from} excl. VAT, pay by invoice.",
     "hammerTitle": "Copper Hammer 620 g — Specifications and Order | Premium Hammer",
-    "hammerDescription": "Copper bearing hammer with tin-plated head, aluminium carbon shaft and knurled grip. €45 or €65 with hard case, excl. VAT. Free shipping from 3 hammers.",
+    "hammerDescription": "Copper bearing hammer with tin-plated head, aluminium carbon shaft and knurled grip. {noCase} or {withCase} with hard case, excl. VAT. Free shipping from 3 hammers.",
     "guideTitle": "Copper hammers: when to use one, and how to choose | Premium Hammer",
     "guideDescription": "A practical guide to copper hammers and soft face hammers: copper vs brass, nylon and dead-blow, sparking, choosing a weight, handle materials and care.",
     "dealersTitle": "Dealers and B2B — Carry Premium Hammer | Tomstroj",
@@ -267,7 +267,7 @@
         "label": "Price",
         "ours": "{prices} excl. VAT",
         "wood": "Usually lower",
-        "composite": "Usually higher"
+        "composite": "Usually lower"
       }
     }
   },
@@ -349,7 +349,7 @@
       },
       {
         "q": "What is the difference between the two versions?",
-        "a": "It is the same hammer. The €65 version comes in a hard protective case with foam."
+        "a": "It is the same hammer. The {casePrice} version comes in a hard protective case with foam."
       },
       {
         "q": "Do prices include VAT?",
@@ -654,7 +654,7 @@
       "eyebrow": "Positioning",
       "title": "Where it sits in the market",
       "lead": "Prices converted to per-gram so they compare fairly; all figures include VAT for a like-for-like view.",
-      "caption": "Ranges from public EU retail listings, November 2026. Premium Hammer sits above wooden-handle hammers and below composite-handle premium hammers.",
+      "caption": "Ranges from public EU retail listings, November 2026. Premium Hammer is priced above both wooden-handle and composite-handle copper hammers.",
       "col": {
         "type": "Product type",
         "weight": "Typical weight",

@@ -28,7 +28,8 @@ export default async function HomePage({ params }: Props) {
   const ind = await getTranslations('industries');
   const faq = await getTranslations('faq');
   const cap = await getTranslations('captions');
-  const faqItems = faq.raw('home') as { q: string; a: string }[];
+  const casePrice = formatPrice(product.variants[1].priceExclVat, locale);
+  const faqItems = (faq.raw('home') as { q: string; a: string }[]).map((i) => ({ q: i.q, a: i.a.replace('{casePrice}', casePrice) }));
   const field = await clientImages(fieldGallery, (id) => cap(id as 'field01'));
 
   const details: { id: MediaId; label: string }[] = [

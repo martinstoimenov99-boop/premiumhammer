@@ -3,9 +3,9 @@
   "meta": {
     "siteName": "Premium Hammer by Tomstroj",
     "homeTitle": "Premium Hammer — Kupferhammer für die Montage | Tomstroj",
-    "homeDescription": "Ein 620-g-Montagehammer mit Kupferkopf, Aluminium-Carbon-Stiel und eloxiertem, gerändeltem Griff. Hergestellt in Slowenien. Ab 45 € zzgl. MwSt., Zahlung auf Rechnung.",
+    "homeDescription": "Ein 620-g-Montagehammer mit Kupferkopf, Aluminium-Carbon-Stiel und eloxiertem, gerändeltem Griff. Hergestellt in Slowenien. Ab {from} zzgl. MwSt., Zahlung auf Rechnung.",
     "hammerTitle": "Kupferhammer 620 g — technische Daten und Bestellung | Premium Hammer",
-    "hammerDescription": "Kupferhammer für Lager mit verzinntem Kopf, Aluminium-Carbon-Stiel und gerändeltem Griff. 45 € oder 65 € mit Koffer, zzgl. MwSt. Versandkostenfrei ab 3 Hämmern.",
+    "hammerDescription": "Kupferhammer für Lager mit verzinntem Kopf, Aluminium-Carbon-Stiel und gerändeltem Griff. {noCase} oder {withCase} mit Koffer, zzgl. MwSt. Versandkostenfrei ab 3 Hämmern.",
     "guideTitle": "Kupferhammer: wann man ihn einsetzt und wie man ihn auswählt | Premium Hammer",
     "guideDescription": "Ein praktischer Ratgeber zu Kupferhämmern und Schonhämmern: Kupfer, Messing, Nylon und rückschlagfreie Hämmer, Funkenbildung, Gewicht, Stielmaterialien und Pflege.",
     "dealersTitle": "Händler und B2B — Premium Hammer ins Sortiment | Tomstroj",
@@ -268,7 +268,7 @@
         "label": "Preis",
         "ours": "{prices} zzgl. MwSt.",
         "wood": "Meist niedriger",
-        "composite": "Meist höher"
+        "composite": "Meist niedriger"
       }
     }
   },
@@ -350,7 +350,7 @@
       },
       {
         "q": "Was ist der Unterschied zwischen den beiden Varianten?",
-        "a": "Es ist derselbe Hammer. Die Variante für 65 € wird in einem Hartschalenkoffer mit Schaumeinlage geliefert."
+        "a": "Es ist derselbe Hammer. Die Variante für {casePrice} wird in einem Hartschalenkoffer mit Schaumeinlage geliefert."
       },
       {
         "q": "Sind die Preise inklusive MwSt.?",
@@ -655,7 +655,7 @@
       "eyebrow": "Positionierung",
       "title": "Wo er im Markt steht",
       "lead": "Preise pro Gramm umgerechnet, damit sie fair vergleichbar sind; alle Angaben inklusive MwSt. für einen direkten Vergleich.",
-      "caption": "Spannen aus öffentlichen Online-Angeboten in der EU, November 2026. Premium Hammer liegt über Hämmern mit Holzstiel und unter Premium-Hämmern mit Composite-Stiel.",
+      "caption": "Spannen aus öffentlichen Online-Angeboten in der EU, November 2026. Premium Hammer liegt preislich über Kupferhämmern mit Holzstiel und mit Composite-Stiel.",
       "col": {
         "type": "Produkttyp",
         "weight": "Typisches Gewicht",

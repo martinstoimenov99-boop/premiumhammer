@@ -2,6 +2,8 @@ import type { Metadata } from 'next';
 import { getTranslations } from 'next-intl/server';
 import { locales, type Locale } from '@/i18n/routing';
 import { siteUrl } from '@/content/company';
+import { product } from '@/content/product';
+import { formatPrice } from './format';
 
 export type PagePath = '' | '/hammer' | '/guide' | '/dealers' | '/about' | '/contact' | '/privacy' | '/imprint' | '/order/thanks';
 
@@ -34,7 +36,13 @@ type MetaKey =
 export async function pageMetadata(locale: Locale, key: MetaKey, path: PagePath, opts: { noindex?: boolean } = {}): Promise<Metadata> {
   const t = await getTranslations({ locale, namespace: 'meta' });
   const title = t(`${key}Title`);
-  const description = t(`${key}Description`);
+  // Prices in descriptions come from content/product.ts, never from the copy.
+  const [noCase, withCase] = product.variants;
+  const description = t(`${key}Description`, {
+    from: formatPrice(Math.min(noCase.priceExclVat, withCase.priceExclVat), locale),
+    noCase: formatPrice(noCase.priceExclVat, locale),
+    withCase: formatPrice(withCase.priceExclVat, locale),
+  });
   const url = localeUrl(locale, path);
   // A page-level `openGraph` replaces the segment's file-based opengraph-image, so reference it explicitly.
   const image = { url: `/${locale}/opengraph-image`, width: 1200, height: 630, alt: t('siteName') };

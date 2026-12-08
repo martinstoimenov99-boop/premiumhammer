@@ -3,9 +3,9 @@
   "meta": {
     "siteName": "Premium Hammer by Tomstroj",
     "homeTitle": "Premium kladivo — bakreno montažno kladivo | Tomstroj",
-    "homeDescription": "Bakreno montažno kladivo, 620 g, z aluminijasto karbonskim držalom in eloksiranim narebričenim ročajem. Izdelano v Sloveniji. Od 45 € brez DDV, plačilo po računu.",
+    "homeDescription": "Bakreno montažno kladivo, 620 g, z aluminijasto karbonskim držalom in eloksiranim narebričenim ročajem. Izdelano v Sloveniji. Od {from} brez DDV, plačilo po računu.",
     "hammerTitle": "Bakreno kladivo 620 g — specifikacije in naročilo | Premium Hammer",
-    "hammerDescription": "Bakreno kladivo za ležaje s pokositreno glavo, aluminijasto karbonskim držalom in narebričenim ročajem. 45 € ali 65 € s kovčkom, brez DDV. Brezplačna dostava od 3 kladiv.",
+    "hammerDescription": "Bakreno kladivo za ležaje s pokositreno glavo, aluminijasto karbonskim držalom in narebričenim ročajem. {noCase} ali {withCase} s kovčkom, brez DDV. Brezplačna dostava od 3 kladiv.",
     "guideTitle": "Bakreno kladivo: kdaj ga uporabiti in kako izbrati | Premium Hammer",
     "guideDescription": "Praktični vodnik po bakrenih in mehkih kladivih: baker, medenina, najlon in kladiva brez odboja, iskrenje, izbira teže, materiali ročajev in nega.",
     "dealersTitle": "Prodajalci in B2B — Premium Hammer v vaši ponudbi | Tomstroj",
@@ -268,7 +268,7 @@
         "label": "Cena",
         "ours": "{prices} brez DDV",
         "wood": "Običajno nižja",
-        "composite": "Običajno višja"
+        "composite": "Običajno nižja"
       }
     }
   },
@@ -350,7 +350,7 @@
       },
       {
         "q": "Kakšna je razlika med različicama?",
-        "a": "Gre za isto kladivo. Različica za 65 € je dobavljena v trdem zaščitnem kovčku s peno."
+        "a": "Gre za isto kladivo. Različica za {casePrice} je dobavljena v trdem zaščitnem kovčku s peno."
       },
       {
         "q": "Ali cene vključujejo DDV?",
@@ -655,7 +655,7 @@
       "eyebrow": "Pozicioniranje",
       "title": "Kam sodi na trgu",
       "lead": "Cene so preračunane na gram, da so primerljive; vsi zneski vključujejo DDV za enakovredno primerjavo.",
-      "caption": "Razponi iz javnih spletnih ponudb v EU, november 2026. Premium kladivo je nad kladivi z lesenim ročajem in pod premium kladivi s kompozitnim ročajem.",
+      "caption": "Razponi iz javnih spletnih ponudb v EU, november 2026. Premium kladivo je cenovno nad bakrenimi kladivi z lesenim in s kompozitnim ročajem.",
       "col": {
         "type": "Vrsta izdelka",
         "weight": "Tipična teža",

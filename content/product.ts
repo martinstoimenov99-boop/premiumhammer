@@ -51,8 +51,8 @@ export const product = {
   ] as const,
   currency: 'EUR',
   variants: [
-    { id: 'nocase', priceExclVat: 45 },
-    { id: 'case', priceExclVat: 65 },
+    { id: 'nocase', priceExclVat: 75 },
+    { id: 'case', priceExclVat: 100 },
   ] as const satisfies readonly { id: VariantId; priceExclVat: number }[],
   /** Free shipping when one company order contains at least this many hammers. */
   freeShippingMinQty: 3,

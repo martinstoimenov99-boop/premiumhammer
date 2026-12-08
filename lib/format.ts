@@ -42,7 +42,7 @@ export function formatDate(iso: string, locale: string) {
   return new Intl.DateTimeFormat(toIntlLocale(locale), { dateStyle: 'long', timeZone: 'Europe/Ljubljana' }).format(new Date(iso));
 }
 
-/** "€45 / €65" */
+/** "€75 / €100" */
 export function priceList(locale: string) {
   return product.variants.map((v) => formatPrice(v.priceExclVat, locale)).join(' / ');
 }
