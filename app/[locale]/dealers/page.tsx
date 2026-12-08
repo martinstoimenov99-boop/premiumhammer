@@ -6,7 +6,7 @@ import { localeUrl, pageMetadata } from '@/lib/seo';
 import { breadcrumbJsonLd } from '@/lib/jsonld';
 import { marketRows, perGram } from '@/content/market';
 import { product } from '@/content/product';
-import { files } from '@/content/media';
+import { brochuresPublic, files } from '@/content/media';
 import { formatDecimalString, formatGrams, formatPrice } from '@/lib/format';
 import { publicFileExists } from '@/lib/media.server';
 import { BenefitCard, Breadcrumbs, ComparisonTable } from '@/components/sections';
@@ -146,6 +146,7 @@ export default async function DealersPage({ params }: Props) {
                 cells: { size: <strong>{t(`sizes.${k}`)}</strong>, qty: t(`sizes.${k}Qty`), price: t('sizes.onRequest') },
               }))}
             />
+            {brochuresPublic ? (<>
             <h2 className="t-h3 mt-12 mb-4">{t('downloads.title')}</h2>
             <ul className="divide-y divide-line rounded-[8px] border border-line bg-white">
               {downloads.map((d) => {
@@ -165,6 +166,7 @@ export default async function DealersPage({ params }: Props) {
                 );
               })}
             </ul>
+            </>) : null}
           </div>
         </div>
       </section>

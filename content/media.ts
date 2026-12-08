@@ -65,6 +65,13 @@ export const media = {
 
 export type MediaId = keyof typeof media;
 
+/**
+ * Public brochure downloads. Set to true to show them on the Dealers page again.
+ * While false, the Downloads block is hidden and /downloads/* redirects to the Dealers page
+ * (next.config.ts). Turned off during the reseller price test: the PDFs still show €45 / €65.
+ */
+export const brochuresPublic = false;
+
 export const files = {
   logoWhite: '/brand/logo-tomstroj-white.png',
   logoBlack: '/brand/logo-tomstroj-black.png',

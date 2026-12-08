@@ -136,6 +136,8 @@ GTM (`GTM-M62NGDQV`, `lib/consent.ts`) uses Google Consent Mode v2 in basic mode
 
 ## Brochures and map
 
+**Currently hidden:** `brochuresPublic = false` in `content/media.ts` hides the Downloads block on the Dealers page and redirects `/downloads/*` to the Dealers page, during the reseller price test (the PDFs still show €45 / €65). Set it to `true` to publish them again.
+
 `npm run brochure` builds the two-page A4 brochure PDFs (`npm run brochure -- de` for one language) from `content/product.ts` and the message files, in the site's fonts and colours, so prices, facts and legal wording always match the site. Fonts: Inter and Inter Tight (SIL Open Font License, `scripts/brochure/fonts/OFL.txt`).
 
 All three brochures (EN, SL, DE) are generated this way. They replaced the originally supplied EN/SL PDFs, which claimed Ex-zone and hazardous-area use, said "Non-sparking" and "SAFE", and showed the "Cooper" label photo. Re-run `npm run brochure` after changing prices, facts or copy, and commit the PDFs.
